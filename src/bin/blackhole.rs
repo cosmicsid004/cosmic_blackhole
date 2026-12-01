@@ -2,6 +2,7 @@ use macroquad::prelude::*;
 
 #[macroquad::main("blackhole")]
 async fn main() {
+    // Sagittarius A*
     let g = 6.67e-11_f64;
     let c = 299_792_458.0_f64;
     let mass = 8.54e36_f64;
