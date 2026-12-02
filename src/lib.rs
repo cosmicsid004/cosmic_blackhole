@@ -24,6 +24,7 @@ fn add(a: State, b: State, k: f64) -> State {
     std::array::from_fn(|i| a[i] + b[i] * k) // a + k * b
 }
 
+// h are steps we are calculating
 pub fn rk4(s: State, h: f64) -> State {
     let k1 = geodesic(s);
     let k2 = geodesic(add(s, k1, h / 2.0));
